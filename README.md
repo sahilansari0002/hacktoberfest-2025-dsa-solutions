@@ -1,3 +1,18 @@
+<a name="overview"></a>
+<img src=".github/project-guide.svg" width="100%" alt="DSA Practice · Algorithms · Python · Java · JavaScript">
+
+<p align="center"><a href="https://github.com/HarshSharmaIN/hacktoberfest-dsa-2k25"><strong>Upstream ↗</strong></a> &nbsp; ✦ &nbsp; <a href="CONTRIBUTING.md"><strong>Contributing</strong></a></p>
+
+**DSA Practice** · A collection of solutions grouped by problem family. Start with a linked list or array problem before comparing dynamic programming approaches.
+
+| Explore | What to look for |
+| :--- | :--- |
+| [`CycleDetection.py`](problems/Linkedlist/CycleDetection.py) | Follow the cycle detection logic. |
+| [`BuyAndSellStocks.java`](problems/arrays/BuyAndSellStocks.java) | Inspect the stock trading exercise. |
+| [`LongestCommonSubstring.js`](problems/Dynamic%20Programming/LongestCommonSubstring.js) | Compare the substring solution. |
+
+---
+
 # Hacktoberfest DSA 🎯
 
 Welcome to **Hacktoberfest DSA** — a beginner-friendly project where you can contribute **Data Structures and Algorithms** solutions in any programming language.
